@@ -1,0 +1,19 @@
+# Fichier de configuration local
+connexion_config.py
+
+# Fichiers Python compilés
+__pycache__/
+*.pyc
+*.pyo
+
+# Environnement virtuel
+venv/
+env/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers éditeur
+.vscode/
+.idea/
